@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+:root {
+  --brand-navy: #1b3a6b;
+  --brand-indigo: #4f46e5;
+  --brand-indigo-soft: #6366f1;
+  --surface-app: #f4f6fa;
+  --surface-card: #ffffff;
+  --surface-muted: #f8fafc;
+  --border-subtle: #e5e7eb;
+  --border-input: #d1d5db;
+  --text-strong: #0f172a;
+  --text-muted: #475569;
+  --text-subtle: #64748b;
+  --status-success: #047857;
+  --status-warning: #b45309;
+  --status-error: #be123c;
+  --status-info: #1d4ed8;
+  --ring: #4f46e5;
+  --shadow-soft: 0 8px 24px rgba(15, 23, 42, 0.06);
+  color-scheme: light;
+}
+
+.dark {
+  --surface-app: #0f172a;
+  --surface-card: #111827;
+  --surface-muted: #1f2937;
+  --border-subtle: #334155;
+  --border-input: #475569;
+  --text-strong: #f8fafc;
+  --text-muted: #cbd5e1;
+  --text-subtle: #94a3b8;
+  --shadow-soft: 0 10px 24px rgba(0, 0, 0, 0.32);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--surface-app);
+  color: var(--text-strong);
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
